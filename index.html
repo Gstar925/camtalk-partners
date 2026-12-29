@@ -1,379 +1,1194 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
 <title>캠톡파트너스 크리에이터 모집</title>
+<meta name="description" content="집에서 원하는 시간에 스마트폰으로 1:1 통화하고, 통화 1분 900원씩 적립하세요. 만 19세 이상 여성 크리에이터 모집." />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <style>
-:root{--bg:#faf7f6;--surface:#ffffff;--surface2:#f4efee;--text:#18151a;--muted:#4f4953;--accent:#e5322d;--accent-soft:#fdecea;--line:#ece6e9}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141216;--surface:#1e1b21;--surface2:#262229;--text:#f3eef2;--muted:#c4bcc6;--accent:#ff5c55;--accent-soft:#3a1d1c;--line:#2e2a31}}
-:root[data-theme="dark"]{--bg:#141216;--surface:#1e1b21;--surface2:#262229;--text:#f3eef2;--muted:#c4bcc6;--accent:#ff5c55;--accent-soft:#3a1d1c;--line:#2e2a31}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;font-size:17px;line-height:1.75;letter-spacing:-0.01em;word-break:keep-all;overflow-wrap:break-word;overflow-x:hidden;padding-bottom:88px;-webkit-text-size-adjust:100%}
-h1,h2,h3{letter-spacing:-0.025em;word-break:keep-all}
-a{color:inherit}
-.btn{flex:1;display:block;text-align:center;text-decoration:none;padding:14px 10px;border-radius:12px;font-weight:700;font-size:16px}
-.btn.p{background:var(--accent);color:#fff}
-.btn.s{border:2px solid var(--accent);color:var(--accent);padding:12px 10px}
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
-@media (min-width:768px){.mbar{display:none}body{padding-bottom:0}}
-a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  :root{
+    --bg:#fff8f1;
+    --bg-soft:#fff1e6;
+    --card:#ffffff;
+    --ink:#171114;
+    --ink-2:#4a3f44;
+    --muted:#7a6a70;
+    --red:#e51f2f;
+    --red-dark:#c1121f;
+    --red-soft:#ffe9eb;
+    --pink-soft:#fff0f2;
+    --line:#f3ddd2;
+    --green:#0a7d4f;
+    --green-soft:#e2f5ec;
+    --yellow:#fee500;
+    --shadow:0 18px 44px rgba(190,60,50,.12);
+    --shadow-sm:0 8px 24px rgba(120,50,40,.09);
+    --radius:26px;
+    --header-h:64px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    line-height:1.55;-webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    overflow-x:hidden;
+  }
+  a{color:inherit}
+  button{font:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:8px}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+  section{scroll-margin-top:calc(var(--header-h) + 14px)}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;height:var(--header-h);
+    background:rgba(255,248,241,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(243,221,210,.7);
+  }
+  .header-in{max-width:1160px;margin:0 auto;padding:0 20px;height:100%;display:flex;align-items:center;gap:18px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px;flex:none}
+  .brand-mark{width:36px;height:36px;border-radius:11px;background:var(--red);display:grid;place-items:center;flex:none}
+  .brand-name{font-weight:800;font-size:18px;letter-spacing:-.02em;line-height:1.1}
+  .brand-sub{font-size:11px;color:var(--muted);font-weight:600}
+  nav{display:flex;gap:4px;margin-left:auto}
+  nav a{text-decoration:none;font-size:14.5px;font-weight:600;color:var(--ink-2);padding:10px 11px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+  nav a:hover{background:var(--red-soft);color:var(--red-dark)}
+  .header-cta{
+    flex:none;margin-left:6px;background:var(--yellow);color:#191600;font-weight:800;font-size:14.5px;
+    border:none;border-radius:999px;padding:0 18px;min-height:44px;box-shadow:0 6px 16px rgba(220,180,0,.35);
+  }
+  @media (max-width:900px){ nav{display:none} .header-cta{margin-left:auto} }
+
+  /* ---------- shared ---------- */
+  .badge{
+    display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;color:var(--ink-2);box-shadow:var(--shadow-sm);
+  }
+  .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--green);flex:none}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:7px;background:var(--red-soft);color:var(--red-dark);
+    border-radius:999px;padding:6px 13px;font-size:13px;font-weight:800;
+  }
+  .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red)}
+  h2{font-size:clamp(28px,5.4vw,44px);line-height:1.22;letter-spacing:-.03em;margin:16px 0 12px;font-weight:800;word-break:keep-all}
+  h2 .hl{color:var(--red)}
+  .lead{color:var(--ink-2);font-size:clamp(15.5px,2.4vw,18px);margin:0;word-break:keep-all}
+  .section{padding:72px 0}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
+    border-radius:999px;font-weight:800;font-size:16.5px;min-height:56px;padding:0 28px;border:none;
+    transition:transform .15s ease,box-shadow .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-red{background:linear-gradient(135deg,#f43a47,var(--red-dark));color:#fff;box-shadow:0 14px 30px rgba(229,31,47,.32)}
+  .btn-kakao{background:var(--yellow);color:#191600;box-shadow:0 14px 30px rgba(220,180,0,.35)}
+  .btn-ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;background:var(--green-soft);color:#075c3a;
+    font-size:13.5px;font-weight:700;border-radius:999px;padding:8px 14px;
+  }
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow-sm);border:1px solid rgba(243,221,210,.65)}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:52px 0 64px;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(560px 420px at 88% 8%,rgba(229,31,47,.14),transparent 65%),
+      radial-gradient(480px 380px at -6% 88%,rgba(255,176,102,.20),transparent 65%);
+  }
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  .hero h1{font-size:clamp(38px,7.6vw,66px);line-height:1.14;letter-spacing:-.035em;margin:20px 0 0;font-weight:800;word-break:keep-all}
+  .hero h1 .amount{color:var(--red);white-space:nowrap}
+  .hero h1 .sub{display:block;font-size:.52em;letter-spacing:-.03em;margin-top:10px}
+  .hero p.desc{font-size:clamp(16px,2.6vw,19px);color:var(--ink-2);margin:20px 0 0;word-break:keep-all}
+  .hero p.desc b{color:var(--ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .cta-note{font-size:13px;color:var(--muted);margin-top:12px;font-weight:600}
+
+  /* phone illustration */
+  .phone-zone{position:relative;display:flex;justify-content:center;padding:14px 6px 30px}
+  .phone-zone::before{
+    content:"";position:absolute;width:min(430px,92%);aspect-ratio:4/5;border-radius:44px;
+    background:linear-gradient(160deg,#ffd9dc,#ffe9d6);transform:rotate(3deg);top:0;
+  }
+  .phone{
+    position:relative;width:min(300px,78vw);aspect-ratio:9/18.6;background:#141013;border-radius:44px;
+    padding:12px;box-shadow:0 34px 64px rgba(60,10,16,.35);transform:rotate(-2deg);
+  }
+  .phone-screen{
+    height:100%;border-radius:34px;overflow:hidden;position:relative;color:#fff;
+    background:linear-gradient(180deg,#3a2b33 0%,#241a20 55%,#171114 100%);
+    display:flex;flex-direction:column;align-items:center;padding:26px 18px 20px;text-align:center;
+  }
+  .phone-notch{width:96px;height:24px;background:#141013;border-radius:999px;margin:-14px auto 14px}
+  .call-status{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700}
+  .call-status .rec{width:7px;height:7px;border-radius:50%;background:#ff4757;animation:pulse 1.6s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  .avatar{
+    width:104px;height:104px;border-radius:50%;margin:26px 0 14px;display:grid;place-items:center;
+    background:linear-gradient(150deg,#ff8a94,#e51f2f);box-shadow:0 16px 34px rgba(229,31,47,.45);
+  }
+  .caller-name{font-size:21px;font-weight:800;letter-spacing:-.02em}
+  .caller-sub{font-size:13px;color:rgba(255,255,255,.72);margin-top:3px;font-weight:600}
+  .call-timer{font-size:34px;font-weight:800;letter-spacing:.02em;margin-top:18px;font-variant-numeric:tabular-nums}
+  .call-earned{font-size:15px;font-weight:700;color:#ffd7da;margin-top:2px;font-variant-numeric:tabular-nums}
+  .call-earned b{color:#fff;font-size:19px}
+  .call-actions{display:flex;gap:16px;margin-top:auto}
+  .call-btn{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.16)}
+  .call-btn.end{background:var(--red);transform:rotate(135deg)}
+  .float-card{
+    position:absolute;background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:13px 16px;z-index:2;
+  }
+  .float-card .fc-label{font-size:11.5px;font-weight:700;color:var(--muted)}
+  .float-card .fc-value{font-size:20px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .float-card .fc-sub{font-size:12px;font-weight:700;color:var(--green)}
+  .fc-accrue{left:0;top:12%}
+  .fc-payout{right:0;bottom:9%;display:flex;align-items:center;gap:11px}
+  .fc-payout .check{width:38px;height:38px;border-radius:12px;background:var(--green-soft);display:grid;place-items:center;flex:none}
+  .example-tag{
+    position:absolute;bottom:0;right:8px;font-size:11.5px;color:var(--muted);font-weight:600;
+  }
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:34px}
+    .hero{padding-top:36px}
+    .fc-accrue{left:2px}
+    .fc-payout{right:2px}
+  }
+  @media (max-width:420px){
+    .float-card{padding:10px 12px;border-radius:15px}
+    .float-card .fc-value{font-size:17px}
+    .cta-row .btn{flex:1 1 100%}
+  }
+
+  /* ---------- key conditions ---------- */
+  .ticker{
+    background:linear-gradient(90deg,var(--red-dark),#f43a47 55%,#ff7a45);color:#fff;
+    overflow:hidden;padding:13px 0;font-weight:800;font-size:14.5px;
+  }
+  .ticker-track{display:flex;gap:44px;width:max-content;animation:tick 30s linear infinite;padding-left:20px}
+  .ticker-track span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+  @keyframes tick{to{transform:translateX(-50%)}}
+  .key-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .key-card{padding:28px 22px;text-align:center}
+  .key-icon{width:54px;height:54px;border-radius:17px;background:var(--pink-soft);display:grid;place-items:center;margin:0 auto 14px}
+  .key-card h3{margin:0;font-size:21px;letter-spacing:-.02em;font-weight:800}
+  .key-card h3 .hl{color:var(--red)}
+  .key-card p{margin:7px 0 0;color:var(--muted);font-size:13.5px;font-weight:600;word-break:keep-all}
+  @media (max-width:900px){.key-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:420px){.key-grid{gap:11px}.key-card{padding:22px 13px}.key-card h3{font-size:18px}}
+
+  /* ---------- concerns ---------- */
+  .concern-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+  .concern{padding:28px}
+  .q-badge{
+    display:inline-grid;place-items:center;width:44px;height:44px;border-radius:14px;color:#fff;font-weight:800;font-size:16px;
+    background:linear-gradient(140deg,#f43a47,var(--red-dark));margin-bottom:16px;
+  }
+  .concern h3{margin:0 0 9px;font-size:21px;letter-spacing:-.02em;font-weight:800;word-break:keep-all}
+  .concern p{margin:0;color:var(--ink-2);font-size:15.5px;word-break:keep-all}
+  .concern p b{color:var(--ink)}
+  @media (max-width:760px){.concern-grid{grid-template-columns:1fr}}
+
+  /* ---------- rate comparison ---------- */
+  .rate-card{padding:34px;margin-top:34px}
+  .rate-row{display:grid;grid-template-columns:118px 1fr 108px;align-items:center;gap:16px;padding:13px 0}
+  .rate-row + .rate-row{border-top:1px dashed var(--line)}
+  .rate-label{font-weight:800;font-size:16px}
+  .rate-label small{display:block;color:var(--muted);font-weight:600;font-size:12.5px}
+  .rate-bar{height:34px;background:var(--pink-soft);border-radius:999px;overflow:hidden}
+  .rate-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#ffb3ba,#f43a47);min-width:34px}
+  .rate-row.top .rate-fill{background:linear-gradient(90deg,#f43a47,var(--red-dark))}
+  .rate-value{text-align:right;font-weight:800;font-size:19px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .rate-row.top .rate-value{color:var(--red);font-size:24px}
+  .rate-note{margin:18px 0 0;color:var(--muted);font-size:13.5px;font-weight:600;word-break:keep-all}
+  @media (max-width:560px){
+    .rate-card{padding:24px 20px}
+    .rate-row{grid-template-columns:84px 1fr 92px;gap:11px}
+    .rate-value{font-size:16px}.rate-row.top .rate-value{font-size:20px}
+  }
+
+  /* ---------- sample day ---------- */
+  .day-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+  .day-total{
+    position:sticky;top:calc(var(--header-h) + 20px);border-radius:var(--radius);color:#fff;padding:30px;
+    background:linear-gradient(145deg,#f43a47,var(--red-dark));box-shadow:0 24px 48px rgba(229,31,47,.30);
+  }
+  .day-total .dt-label{font-size:13.5px;font-weight:700;color:rgba(255,255,255,.85);display:flex;justify-content:space-between}
+  .day-total .dt-value{font-size:clamp(38px,6vw,52px);font-weight:800;letter-spacing:-.03em;margin-top:8px;font-variant-numeric:tabular-nums}
+  .day-total .dt-bar{height:9px;border-radius:999px;background:rgba(255,255,255,.32);margin-top:18px;overflow:hidden}
+  .day-total .dt-fill{height:100%;width:0;background:#fff;border-radius:999px;transition:width .5s ease}
+  .day-total p{margin:16px 0 0;font-size:13.5px;color:rgba(255,255,255,.88);font-weight:600;word-break:keep-all}
+  .timeline{position:relative;margin:0;padding:0;list-style:none}
+  .timeline::before{content:"";position:absolute;left:63px;top:14px;bottom:14px;width:2px;background:#f6cdd2}
+  .tl-item{position:relative;display:grid;grid-template-columns:52px 1fr;gap:34px;padding:9px 0}
+  .tl-time{font-weight:800;font-size:14.5px;color:var(--red-dark);text-align:right;padding-top:20px;font-variant-numeric:tabular-nums}
+  .tl-dot{position:absolute;left:58px;top:27px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid #f0a8b0;z-index:1}
+  .tl-item.done .tl-dot{background:var(--red);border-color:var(--red)}
+  .tl-card{padding:19px 22px}
+  .tl-card h3{margin:0;font-size:17px;font-weight:800;letter-spacing:-.01em;word-break:keep-all}
+  .tl-card p{margin:5px 0 0;color:var(--muted);font-size:14px;font-weight:600;word-break:keep-all}
+  .tl-amount{margin-top:8px;font-weight:800;color:var(--green);font-size:16px;font-variant-numeric:tabular-nums}
+  @media (max-width:900px){
+    .day-grid{grid-template-columns:1fr;gap:26px}
+    .day-total{position:static}
+  }
+
+  /* ---------- how it works / revenue ---------- */
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+  .flow-step{padding:26px 22px;position:relative}
+  .flow-num{font-size:13px;font-weight:800;color:var(--red);letter-spacing:.08em}
+  .flow-step h3{margin:9px 0 7px;font-size:19px;font-weight:800;letter-spacing:-.02em;word-break:keep-all}
+  .flow-step p{margin:0;color:var(--muted);font-size:14px;font-weight:600;word-break:keep-all}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+  .rev{padding:28px}
+  .rev .rev-tag{font-size:12.5px;font-weight:800;color:var(--red-dark);background:var(--red-soft);border-radius:999px;padding:5px 11px;display:inline-block}
+  .rev h3{margin:14px 0 8px;font-size:21px;font-weight:800;letter-spacing:-.02em;word-break:keep-all}
+  .rev .rev-big{font-size:27px;font-weight:800;color:var(--red);letter-spacing:-.02em}
+  .rev p{margin:8px 0 0;color:var(--ink-2);font-size:14.5px;word-break:keep-all}
+  @media (max-width:900px){.flow{grid-template-columns:repeat(2,1fr)}.rev-grid{grid-template-columns:1fr}}
+  @media (max-width:480px){.flow{grid-template-columns:1fr}}
+
+  /* ---------- calculator ---------- */
+  .calc{padding:36px;margin-top:34px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .calc-control{margin-bottom:30px}
+  .calc-control:last-of-type{margin-bottom:0}
+  .calc-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+  .calc-head label{font-weight:800;font-size:16.5px}
+  .calc-head output{font-weight:800;font-size:21px;color:var(--red);font-variant-numeric:tabular-nums}
+  .calc-hint{font-size:13px;color:var(--muted);font-weight:600;margin-top:9px;word-break:keep-all}
+  input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0;display:block}
+  input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:999px;background:linear-gradient(90deg,var(--red) var(--fill,50%),#f6dde0 var(--fill,50%))}
+  input[type=range]::-webkit-slider-thumb{
+    -webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:#fff;margin-top:-12px;
+    border:3px solid var(--red);box-shadow:0 6px 16px rgba(229,31,47,.35);cursor:pointer;
+  }
+  input[type=range]::-moz-range-track{height:10px;border-radius:999px;background:#f6dde0}
+  input[type=range]::-moz-range-progress{height:10px;border-radius:999px;background:var(--red)}
+  input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid var(--red);box-shadow:0 6px 16px rgba(229,31,47,.35);cursor:pointer}
+  .calc-result{background:var(--pink-soft);border:1px solid #f8d7db;border-radius:22px;padding:28px}
+  .calc-result .cr-label{font-size:13.5px;font-weight:800;color:var(--red-dark)}
+  .calc-result .cr-month{font-size:clamp(36px,6vw,50px);font-weight:800;letter-spacing:-.03em;line-height:1.15;font-variant-numeric:tabular-nums}
+  .calc-result .cr-month small{font-size:.45em;font-weight:800}
+  .cr-rows{margin-top:18px;border-top:1px dashed #f0c3c9;padding-top:16px;display:grid;gap:9px}
+  .cr-row{display:flex;justify-content:space-between;font-size:15px;font-weight:700;color:var(--ink-2)}
+  .cr-row b{color:var(--ink);font-variant-numeric:tabular-nums}
+  .calc-formula{grid-column:1/-1;margin:0;color:var(--muted);font-size:13.5px;font-weight:600;word-break:keep-all}
+  @media (max-width:900px){.calc{grid-template-columns:1fr;gap:28px;padding:28px 22px}}
+
+  /* ---------- start steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+  .step{padding:28px 24px}
+  .step-num{
+    width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:19px;color:#fff;
+    background:linear-gradient(140deg,#f43a47,var(--red-dark));box-shadow:0 10px 22px rgba(229,31,47,.32);margin-bottom:16px;
+  }
+  .step h3{margin:0 0 8px;font-size:19px;font-weight:800;letter-spacing:-.02em;word-break:keep-all}
+  .step p{margin:0;color:var(--ink-2);font-size:14.5px;word-break:keep-all}
+  .warn{
+    margin-top:18px;border-radius:var(--radius);padding:26px 28px;background:#171114;color:#fff;
+    display:flex;gap:18px;align-items:flex-start;
+  }
+  .warn .warn-icon{flex:none;width:46px;height:46px;border-radius:14px;background:var(--red);display:grid;place-items:center}
+  .warn h3{margin:2px 0 6px;font-size:19px;font-weight:800;letter-spacing:-.02em;word-break:keep-all}
+  .warn p{margin:0;color:rgba(255,255,255,.82);font-size:15px;word-break:keep-all}
+  .warn p b{color:#ffd7da}
+  @media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:540px){.steps{grid-template-columns:1fr}.warn{padding:22px}}
+
+  /* ---------- safety ---------- */
+  .safety-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+  .safety{padding:30px}
+  .safety h3{margin:0 0 18px;font-size:21px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:11px}
+  .safety h3 .s-icon{width:42px;height:42px;border-radius:13px;background:var(--pink-soft);display:grid;place-items:center;flex:none}
+  .safety ul{list-style:none;margin:0;padding:0;display:grid;gap:15px}
+  .safety li{display:flex;gap:12px;font-size:15px;color:var(--ink-2);word-break:keep-all}
+  .safety li b{color:var(--ink)}
+  .safety .tick{flex:none;width:24px;height:24px;border-radius:50%;background:var(--green-soft);display:grid;place-items:center;margin-top:1px}
+  @media (max-width:820px){.safety-grid{grid-template-columns:1fr}}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{margin-top:34px;display:grid;gap:12px}
+  .faq{background:#fff;border:1px solid rgba(243,221,210,.65);border-radius:20px;box-shadow:var(--shadow-sm);overflow:hidden}
+  .faq button{
+    width:100%;background:none;border:none;text-align:left;padding:20px 22px;min-height:60px;
+    display:flex;align-items:center;gap:13px;font-size:16.5px;font-weight:800;letter-spacing:-.01em;color:var(--ink);
+  }
+  .faq button .q-mark{color:var(--red);font-weight:800;flex:none}
+  .faq button .chev{margin-left:auto;flex:none;transition:transform .25s ease;color:var(--muted)}
+  .faq.open button .chev{transform:rotate(180deg)}
+  .faq-panel{display:none;padding:0 22px 22px 55px;color:var(--ink-2);font-size:15px;word-break:keep-all}
+  .faq.open .faq-panel{display:block}
+  @media (max-width:480px){.faq-panel{padding-left:22px}}
+
+  /* ---------- final CTA / footer ---------- */
+  .final{
+    border-radius:34px;padding:52px 40px;color:#fff;position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#2a1c22,#171114 60%);box-shadow:0 30px 60px rgba(40,10,16,.30);
+  }
+  .final::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 340px at 92% -10%,rgba(229,31,47,.5),transparent 65%)}
+  .final-in{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .final h2{color:#fff;margin-top:0}
+  .final .lead{color:rgba(255,255,255,.82)}
+  .contact-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:26px}
+  .contact-card h3{margin:0 0 6px;font-size:18px;font-weight:800}
+  .contact-card p{margin:0 0 18px;color:rgba(255,255,255,.78);font-size:14px;word-break:keep-all}
+  .id-row{display:flex;gap:10px;align-items:stretch}
+  .id-box{
+    flex:1;background:#fff;color:var(--ink);border-radius:14px;padding:0 16px;min-height:54px;
+    display:flex;flex-direction:column;justify-content:center;min-width:0;
+  }
+  .id-box small{font-size:11px;font-weight:800;color:var(--muted)}
+  .id-box b{font-size:19px;letter-spacing:.01em}
+  .copy-btn{
+    flex:none;background:var(--yellow);color:#191600;border:none;border-radius:14px;font-weight:800;
+    padding:0 20px;min-height:54px;font-size:15px;
+  }
+  .copy-msg{min-height:20px;font-size:13px;font-weight:700;color:#8fe3bb;margin-top:10px}
+  .contact-links{display:grid;gap:10px;margin-top:6px}
+  .contact-links a{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;
+    padding:14px 16px;min-height:52px;font-weight:700;font-size:14.5px;word-break:break-all;
+  }
+  .contact-links a span{color:rgba(255,255,255,.65);font-size:12.5px;font-weight:700;flex:none}
+  @media (max-width:900px){.final-in{grid-template-columns:1fr;gap:28px}.final{padding:40px 24px}}
+  footer{padding:44px 0 54px;color:var(--muted);font-size:13px;font-weight:600}
+  footer .f-brand{font-weight:800;color:var(--ink-2);font-size:15px;margin-bottom:10px}
+  footer p{margin:5px 0;word-break:keep-all}
+
+  /* ---------- DM / partner CTAs, app image ---------- */
+  .btn-dm{background:#171114;color:#fff;box-shadow:0 14px 30px rgba(23,17,20,.28)}
+  .btn-dm svg,.btn-red svg{flex:none}
+  .cta-note button{background:none;border:none;padding:6px 2px;font:inherit;font-weight:800;color:var(--red-dark);text-decoration:underline;text-underline-offset:3px;min-height:32px}
+  .app-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .app-figure{margin:0;border-radius:30px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(243,221,210,.8);background:#171114}
+  .app-figure img{display:block;width:100%;height:auto;aspect-ratio:588/402;object-fit:cover}
+  .app-points{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+  .app-points li{display:flex;gap:11px;color:var(--ink-2);font-size:15.5px;word-break:keep-all}
+  .app-points li b{color:var(--ink)}
+  .app-points .tick{flex:none;width:24px;height:24px;border-radius:50%;background:var(--green-soft);display:grid;place-items:center;margin-top:1px}
+  @media (max-width:900px){.app-grid{grid-template-columns:1fr;gap:26px}}
+
+  /* ---------- real testimonial (from partner video) ---------- */
+  .review-panel{
+    border-radius:34px;padding:48px 40px;color:#fff;position:relative;overflow:hidden;
+    background:linear-gradient(155deg,#1b3fd6,#122a9e 62%,#0d1f78);
+    box-shadow:0 30px 60px rgba(18,42,158,.30);
+  }
+  .review-panel::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 320px at 96% -8%,rgba(255,214,64,.28),transparent 65%)}
+  .review-in{position:relative}
+  .review-eyebrow{display:inline-flex;align-items:center;gap:7px;background:#ffd640;color:#1a1400;border-radius:999px;padding:6px 13px;font-size:13px;font-weight:800}
+  .review-panel h2{color:#fff}
+  .review-panel h2 .hl{color:#ffd640}
+  .review-panel .lead{color:rgba(255,255,255,.85)}
+  .review-feature{
+    margin-top:32px;background:#fff;color:var(--ink);border-radius:26px;padding:32px;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;
+    box-shadow:0 22px 44px rgba(6,14,60,.35);
+  }
+  .review-who{display:flex;align-items:center;gap:13px}
+  .review-avatar{width:52px;height:52px;border-radius:18px;display:grid;place-items:center;flex:none;background:#e8ecff}
+  .review-name{font-size:19px;font-weight:800;letter-spacing:-.02em}
+  .review-tag{font-size:12px;font-weight:800;color:#122a9e;background:#e8ecff;border-radius:999px;padding:3px 9px;display:inline-block;margin-top:3px}
+  .review-quote{margin:20px 0 0;font-size:clamp(18px,2.6vw,22px);line-height:1.55;font-weight:700;letter-spacing:-.015em;word-break:keep-all}
+  .review-quote b{color:var(--red)}
+  .review-sub{margin:14px 0 0;color:var(--ink-2);font-size:15px;word-break:keep-all}
+  .review-stats{display:grid;gap:11px}
+  .review-stat{background:var(--bg-soft);border:1px solid var(--line);border-radius:18px;padding:16px 20px;display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+  .review-stat small{font-size:13px;font-weight:800;color:var(--muted);word-break:keep-all}
+  .review-stat b{font-size:24px;font-weight:800;letter-spacing:-.02em;color:#122a9e;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .review-stat.hot{background:#fff7d6;border-color:#f2dd8a}
+  .review-stat.hot b{color:var(--red)}
+  .review-qa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+  .review-qa{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.20);border-radius:24px;padding:26px}
+  .review-qa-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .review-qa-num{font-size:12.5px;font-weight:800;color:rgba(255,255,255,.75)}
+  .review-check{display:inline-flex;align-items:center;gap:6px;background:#ffd640;color:#1a1400;font-size:12.5px;font-weight:800;border-radius:999px;padding:5px 11px}
+  .review-qa h3{margin:14px 0 9px;font-size:22px;font-weight:800;letter-spacing:-.02em;color:#ffd640;word-break:keep-all}
+  .review-qa p{margin:0;color:rgba(255,255,255,.88);font-size:15px;word-break:keep-all}
+  .review-qa p b{color:#fff}
+  .review-disclaimer{margin:22px 0 0;color:rgba(255,255,255,.72);font-size:13.5px;font-weight:600;word-break:keep-all}
+  .review-panel .btn-dm{background:#fff;color:#171114}
+  @media (max-width:900px){
+    .review-feature{grid-template-columns:1fr;gap:24px}
+    .review-qa-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:560px){
+    .review-panel{padding:36px 20px;border-radius:28px}
+    .review-feature{padding:26px 22px}
+    .review-stat b{font-size:21px}
+    .review-panel .cta-row .btn{flex:1 1 100%}
+  }
+  .final-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .final .btn-dm{background:#fff;color:#171114}
+  @media (max-width:420px){.final-cta-row .btn{flex:1 1 100%}}
+  .bottom-bar{display:none}
+  @media (max-width:760px){
+    body{padding-bottom:calc(82px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .bottom-bar{
+      display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;
+      padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+      background:rgba(255,248,241,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+      border-top:1px solid var(--line);
+    }
+    .bottom-bar a{
+      display:flex;align-items:center;justify-content:center;gap:7px;min-height:54px;border-radius:999px;
+      text-decoration:none;font-weight:800;font-size:15.5px;
+    }
+    .bottom-bar .bb-dm{background:#171114;color:#fff}
+    .bottom-bar .bb-partner{background:linear-gradient(135deg,#f43a47,var(--red-dark));color:#fff;box-shadow:0 10px 22px rgba(229,31,47,.32)}
+  }
+
+  /* Section content is always visible, including print and full-page capture. */
+  .reveal{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+    .ticker-track{animation:none;flex-wrap:wrap;width:auto}
+  }
 </style>
 </head>
 <body>
+
 <header>
-<div style="max-width:960px;margin:0 auto;padding:56px 20px 40px">
-<p style="margin:0 0 12px;font-size:13px;letter-spacing:.08em;color:var(--accent);font-weight:700">처음이어도 괜찮아요 · 캠톡파트너스</p>
-<h1 style="margin:0 0 16px;font-size:clamp(32px,7.5vw,50px);line-height:1.2">1시간 통화하면<br><span style="color:var(--accent)">54,000원</span>,<br>신청 당일 1시간 이내 지급돼요</h1>
-<p style="margin:0 0 24px;font-size:18px;color:var(--muted);max-width:560px">집에서, 내가 편한 시간에 스마트폰으로 대화만 하면 돼요. 통화 1분에 900원씩 쌓이고, 처음이라 낯설어도 전담 매니저가 하나하나 알려드려요.</p>
-<ul style="margin:0 0 28px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px">
-<li style="background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px">가입비 0원</li>
-<li style="background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px">언제든 그만둬도 OK</li>
-<li style="background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px">얼굴 노출은 내 선택</li>
-</ul>
-<div style="display:flex;gap:10px;max-width:480px">
-<a class="btn p" href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">DM 상담하기</a>
-<a class="btn s" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록</a>
-</div>
-</div>
+  <div class="header-in">
+    <a class="brand" href="#top" aria-label="캠톡파트너스 맨 위로">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H9l-5 4.5v-15Z" fill="#fff"/><circle cx="8.6" cy="9.5" r="1.35" fill="#e51f2f"/><circle cx="12.4" cy="9.5" r="1.35" fill="#e51f2f"/><circle cx="16.2" cy="9.5" r="1.35" fill="#e51f2f"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">캠톡파트너스</span><br />
+        <span class="brand-sub">크리에이터 모집</span>
+      </span>
+    </a>
+    <nav aria-label="페이지 목차">
+      <a href="#conditions">활동 조건</a>
+      <a href="#rates">수익 안내</a>
+      <a href="#calculator">수익 계산</a>
+      <a href="#steps">시작 방법</a>
+      <a href="#safety">정산·안전</a>
+      <a href="#reviews">실제 후기</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="header-cta" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">파트너 등록</a>
+  </div>
 </header>
 
-<style>
-.strip{border-block:1px solid var(--line);background:var(--surface);overflow-x:auto;scrollbar-width:none}
-.strip::-webkit-scrollbar{display:none}
-.strip ul{list-style:none;margin:0 auto;padding:14px 20px;display:flex;gap:24px;white-space:nowrap;max-width:960px;font-size:15px;color:var(--muted)}
-.strip b{color:var(--text)}
-.wrap{max-width:960px;margin:0 auto;padding:64px 20px}
-.wrap+.wrap{border-top:1px solid var(--line)}
-.eyebrow{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--accent);font-weight:700}
-h2{margin:0 0 14px;font-size:clamp(26px,5.5vw,34px);line-height:1.35;font-weight:800}
-.lead{margin:0 0 28px;color:var(--muted);font-size:17px;max-width:620px}
-.note{margin:16px 0 0;font-size:14px;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 22px 24px}
-.card h3{margin:0 0 6px;font-size:19px}
-.card p{margin:0;color:var(--muted);font-size:16px}
-.qn{display:inline-block;font-weight:800;color:var(--accent);font-size:14px;margin-bottom:6px}
-</style>
-<nav class="strip" aria-label="핵심 조건">
-<ul>
-<li>1분 통화 <b>900원</b></li><li>1시간 통화 <b>54,000원</b></li><li>가입비·교육비 <b>0원</b></li><li>정산 <b>당일 1시간 이내</b></li><li>의무 시간·위약금 <b>없음</b></li><li>닉네임 활동 · <b>캡처 차단</b></li>
-</ul>
-</nav>
+<main id="top">
 
-<section class="wrap">
-<p class="eyebrow">처음이라 걱정되시죠?</p>
-<h2>처음 오신 분들이<br>가장 많이 묻는 두 가지</h2>
-<p class="lead">망설여지는 게 당연해요. 시작하기 전에 꼭 알려드리고 싶은 것부터 말씀드릴게요.</p>
-<div class="grid">
-<div class="card"><span class="qn">Q1</span><h3>얼굴이 나오는 게 부담돼요</h3><p>괜찮아요. 마스크나 필터로 얼굴을 가리고 활동하는 분이 많아요. 캠톡이 공식으로 허용하는 방식이에요.</p></div>
-<div class="card"><span class="qn">Q2</span><h3>주변에 알려질까 봐 걱정돼요</h3><p>본명 대신 닉네임으로만 활동하고, 앱에서 화면 캡처와 녹화가 막혀 있어요. 연락처도 상대에게 보이지 않아요.</p></div>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot"></span>만 19세 이상 여성 · 처음이어도 안내해 드려요</span>
+        <h1>
+          1시간 통화하면<br />
+          <span class="amount">54,000원</span>
+          <span class="sub">1만 원부터, 신청 당일 1시간 이내 지급</span>
+        </h1>
+        <p class="desc">
+          출퇴근 없이 집에서, 내가 원하는 시간에만 스마트폰으로 1:1 통화를 나누는 재택 부업이에요.
+          통화 <b>1분에 900원</b>씩 적립되고, 얼굴 공개는 강요하지 않아요.
+        </p>
+        <div class="chips">
+          <span class="chip">✓ 가입비·교육비 0원</span>
+          <span class="chip">✓ 정해진 근무 시간 없음</span>
+          <span class="chip">✓ 음성 통화만 해도 OK</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-red" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록하기
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-dm" href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="#fff" stroke-width="2.1"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="2.1"/><circle cx="17.2" cy="6.8" r="1.35" fill="#fff"/></svg>
+            DM 상담하기
+          </a>
+        </div>
+        <p class="cta-note">상담만 받고 결정하셔도 괜찮아요. 카카오톡 ID <b>0825ii</b> <button type="button" data-copy-kakao>ID 복사하기</button> · <a href="#calculator" style="font-weight:800;color:var(--red-dark)">내 수익 계산해 보기</a></p>
+      </div>
+
+      <div class="phone-zone" aria-label="통화 화면 예시 일러스트">
+        <div class="float-card fc-accrue" aria-hidden="true">
+          <div class="fc-label">통화 중 적립</div>
+          <div class="fc-value" id="floatAmount">11,250원</div>
+          <div class="fc-sub">1초에 15원씩 쌓여요</div>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+            <span class="call-status"><span class="rec"></span>1:1 통화 중</span>
+            <div class="avatar">
+              <svg width="52" height="52" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="8.2" r="3.6" fill="#fff"/>
+                <path d="M4.5 19.6c1.4-3.4 4.1-5 7.5-5s6.1 1.6 7.5 5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="caller-name">닉네임으로 활동 중</div>
+            <div class="caller-sub">실명·연락처는 공개되지 않아요</div>
+            <div class="call-timer" id="callTimer">12:30</div>
+            <div class="call-earned">지금까지 <b id="callAmount">11,250원</b> 적립</div>
+            <div class="call-actions">
+              <span class="call-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="9" y="3" width="6" height="11" rx="3" fill="#fff"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <span class="call-btn end">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l1.6 4.6-2.3 1.8a12.6 12.6 0 0 0 5.3 5.3l1.8-2.3L20 15v4a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 3 6.2 2 2 0 0 1 5 4Z" fill="#fff"/></svg>
+              </span>
+              <span class="call-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="12" height="10" rx="2.5" fill="#fff"/><path d="m15.5 10.6 5-3.1v9l-5-3.1" fill="#fff"/></svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="float-card fc-payout" aria-hidden="true">
+          <span class="check">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span>
+            <span class="fc-label">정산 신청 완료</span><br />
+            <span class="fc-value">당일 1시간 이내 지급</span>
+          </span>
+        </div>
+        <span class="example-tag">화면은 이해를 돕는 예시예요</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack">
+      <span>♥ 통화 1분 900원</span><span>♥ 1시간 54,000원</span><span>♥ 1만 원부터 정산 신청</span>
+      <span>♥ 신청 당일 1시간 이내 지급</span><span>♥ 가입비·교육비 0원</span><span>♥ 얼굴 공개 강요 없음</span>
+      <span>♥ 닉네임으로 활동</span><span>♥ 전속 계약 없음</span>
+    </div>
+  </div>
+
+  <!-- KEY CONDITIONS -->
+  <section class="section" id="conditions" style="padding-bottom:20px">
+    <div class="wrap">
+      <div class="key-grid reveal">
+        <article class="card key-card">
+          <div class="key-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#e51f2f" stroke-width="2.2"/><path d="M7.5 8.2 12 13l4.5-4.8M8 14.4h8M8 16.9h8M12 13v4.6" stroke="#e51f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>1시간 <span class="hl">54,000원</span></h3>
+          <p>통화 1분마다 900원씩 적립돼요</p>
+        </article>
+        <article class="card key-card">
+          <div class="key-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="6.5" width="18" height="12" rx="3" stroke="#e51f2f" stroke-width="2.2"/><path d="M3 10.5h18" stroke="#e51f2f" stroke-width="2.2"/><circle cx="17.2" cy="14.8" r="1.4" fill="#e51f2f"/></svg>
+          </div>
+          <h3>1만 원부터 정산</h3>
+          <p>적립금이 1만 원 이상이면 신청할 수 있어요</p>
+        </article>
+        <article class="card key-card">
+          <div class="key-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M13 2.8 4.8 13.4h5.4L9 21.2l8.2-10.6h-5.4L13 2.8Z" fill="#e51f2f"/></svg>
+          </div>
+          <h3><span class="hl">당일 1시간 이내</span> 지급</h3>
+          <p>신청한 당일, 등록한 계좌로 입금돼요</p>
+        </article>
+        <article class="card key-card">
+          <div class="key-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6" stroke="#e51f2f" stroke-width="2.2"/><path d="M10.8 18.6h2.4" stroke="#e51f2f" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>스마트폰 하나로 시작</h3>
+          <p>가입비·교육비 0원, 집에서 바로 활동해요</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP INTRO -->
+  <section class="section" id="app" style="padding-top:44px">
+    <div class="wrap app-grid reveal">
+      <figure class="app-figure">
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4SjlRXhpZgAATU0AKgAAAAgABQEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAAITAAMAAAABAAEAAIdpAAQAAAABAAAAWgAAALQAAABIAAAAAQAAAEgAAAABAAeQAAAHAAAABDAyMjGRAQAHAAAABAECAwCgAAAHAAAABDAxMDCgAQADAAAAAQABAACgAgAEAAAAAQAAAkygAwAEAAAAAQAAAZKkBgADAAAAAQAAAAAAAAAAAAQBAwADAAAAAQAGAAABGgAFAAAAAQAAAQIBGwAFAAAAAQAAAQoBKAADAAAAAQACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAASAAAAAEAAABIAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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" alt="캠톡 앱 화면과 캠톡 로고, ‘캠톡커와 팬을 위한 공간’ 문구가 담긴 캠톡파트너스 앱 소개 이미지" width="588" height="402" loading="lazy" />
+      </figure>
+      <div>
+        <span class="eyebrow">캠톡 앱으로 활동해요</span>
+        <h2>스마트폰 하나로,<br />집에서 바로 시작</h2>
+        <p class="lead">캠톡은 여성 크리에이터와 남성 이용자가 앱 안에서 1:1로 통화하는 플랫폼이에요. 파트너로 등록하고 프로필을 세팅하면, 원하는 시간에 접속해서 통화를 받을 수 있어요.</p>
+        <ul class="app-points">
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>닉네임으로 활동</b>해서 실명과 연락처는 공개되지 않아요.</span></li>
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>영상이 부담스러우면 <b>음성으로만 통화</b>해도 돼요.</span></li>
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>앱 안에서 <b>화면 캡처와 녹화가 차단</b>되고, 불편한 상대는 바로 차단·신고할 수 있어요.</span></li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-red" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록하기</a>
+          <a class="btn btn-dm" href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">DM 상담하기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCERNS -->
+  <section class="section" id="concerns">
+    <div class="wrap reveal">
+      <span class="eyebrow">처음이라 걱정되시죠?</span>
+      <h2>시작 전에 가장 많이<br />물어보시는 두 가지</h2>
+      <p class="lead">낯설고 망설여지는 게 당연해요. 궁금한 점부터 솔직하게 알려드릴게요.</p>
+      <div class="concern-grid">
+        <article class="card concern">
+          <span class="q-badge">Q1</span>
+          <h3>얼굴을 꼭 보여줘야 하나요?</h3>
+          <p>아니요, <b>얼굴 공개를 강요하지 않아요.</b> 영상이 부담스러우면 음성으로만 통화하셔도 되고, 마스크나 필터를 사용하는 방법도 있어요. 편한 방식으로 시작하시면 돼요.</p>
+        </article>
+        <article class="card concern">
+          <span class="q-badge">Q2</span>
+          <h3>주변에 알려질까 봐 걱정돼요</h3>
+          <p>상대방에게는 <b>활동 닉네임만</b> 보이고, 실명과 연락처는 공개되지 않아요. 앱 안에서는 화면 캡처와 녹화가 차단되고, 불편한 상대는 바로 차단·신고할 수 있어요.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RATES -->
+  <section class="section" id="rates" style="background:var(--bg-soft);padding-top:64px;padding-bottom:64px">
+    <div class="wrap reveal">
+      <span class="eyebrow">통화한 시간만큼 쌓여요</span>
+      <h2>오래 통화할수록,<br />적립금도 <span class="hl">그만큼</span></h2>
+      <p class="lead">실제로 통화한 시간을 기준으로 1초에 15원씩 적립돼요. 선물과 유료 게시물 판매 수익은 별도로 더해져요.</p>
+      <div class="card rate-card" role="img" aria-label="통화 시간별 적립금: 1분 900원, 10분 9,000원, 30분 27,000원, 60분 54,000원">
+        <div class="rate-row">
+          <div class="rate-label">1분<small>짧은 통화도 적립</small></div>
+          <div class="rate-bar"><div class="rate-fill" style="width:6%"></div></div>
+          <div class="rate-value">900원</div>
+        </div>
+        <div class="rate-row">
+          <div class="rate-label">10분<small>가볍게 한 통화</small></div>
+          <div class="rate-bar"><div class="rate-fill" style="width:22%"></div></div>
+          <div class="rate-value">9,000원</div>
+        </div>
+        <div class="rate-row">
+          <div class="rate-label">30분<small>대화가 길어지면</small></div>
+          <div class="rate-bar"><div class="rate-fill" style="width:55%"></div></div>
+          <div class="rate-value">27,000원</div>
+        </div>
+        <div class="rate-row top">
+          <div class="rate-label">60분<small>선물 수익 별도</small></div>
+          <div class="rate-bar"><div class="rate-fill" style="width:100%"></div></div>
+          <div class="rate-value">54,000원</div>
+        </div>
+        <p class="rate-note">프로필 세팅 후에는 전화가 들어오는 구조이지만, 실제 통화량은 접속 시간과 시간대에 따라 달라질 수 있어요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAMPLE DAY -->
+  <section class="section" id="day">
+    <div class="wrap day-grid">
+      <div class="reveal">
+        <span class="eyebrow">어느 저녁의 예시</span>
+        <h2>하루 활동이<br />어떤 모습일까요?</h2>
+        <p class="lead">저녁에 접속해 통화한 하루를 예시로 보여드릴게요. 금액은 통화 1분 900원 기준으로 계산했어요.</p>
+        <div class="day-total" style="margin-top:30px">
+          <div class="dt-label"><span>오늘 적립 예시</span><span>예시</span></div>
+          <div class="dt-value" id="dayTotal">54,000원</div>
+          <div class="dt-bar"><div class="dt-fill" id="dayFill" style="width:100%"></div></div>
+          <p>실제 수익은 통화량과 활동 시간대에 따라 달라요. 아래 금액은 이해를 돕기 위한 예시이며, 수익을 보장하지 않아요.</p>
+        </div>
+      </div>
+      <ol class="timeline reveal" id="timeline">
+        <li class="tl-item" data-amount="0">
+          <span class="tl-time">20:00</span><span class="tl-dot"></span>
+          <div class="card tl-card">
+            <h3>앱 접속 · 프로필 확인</h3>
+            <p>원하는 시간에 접속해 통화 받을 준비를 해요.</p>
+          </div>
+        </li>
+        <li class="tl-item" data-amount="18000">
+          <span class="tl-time">20:05</span><span class="tl-dot"></span>
+          <div class="card tl-card">
+            <h3>첫 통화 20분</h3>
+            <p>가볍게 인사하고 대화를 나눠요.</p>
+            <div class="tl-amount">+18,000원</div>
+          </div>
+        </li>
+        <li class="tl-item" data-amount="27000">
+          <span class="tl-time">20:40</span><span class="tl-dot"></span>
+          <div class="card tl-card">
+            <h3>통화 30분</h3>
+            <p>대화가 이어지면 적립금도 함께 쌓여요.</p>
+            <div class="tl-amount">+27,000원</div>
+          </div>
+        </li>
+        <li class="tl-item" data-amount="9000">
+          <span class="tl-time">21:25</span><span class="tl-dot"></span>
+          <div class="card tl-card">
+            <h3>짧은 통화 10분</h3>
+            <p>짧은 통화도 1초 단위로 적립돼요.</p>
+            <div class="tl-amount">+9,000원</div>
+          </div>
+        </li>
+        <li class="tl-item" data-amount="0">
+          <span class="tl-time">21:40</span><span class="tl-dot"></span>
+          <div class="card tl-card">
+            <h3>활동 마무리 · 정산 신청</h3>
+            <p>1만 원 이상 쌓이면 신청할 수 있고, 신청 당일 1시간 이내에 지급돼요.</p>
+            <div class="tl-amount">예시 합계 54,000원</div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS + REVENUE -->
+  <section class="section" id="how" style="background:var(--bg-soft);padding-top:64px;padding-bottom:64px">
+    <div class="wrap reveal">
+      <span class="eyebrow">캠톡은 어떤 플랫폼인가요</span>
+      <h2>스마트폰으로 나누는<br />1:1 통화 플랫폼</h2>
+      <p class="lead">캠톡은 여성 크리에이터와 남성 이용자가 앱 안에서 1:1로 통화하는 플랫폼이에요. 크리에이터는 원하는 시간에 접속해서 통화를 받을 수 있어요.</p>
+      <div class="flow">
+        <article class="card flow-step">
+          <span class="flow-num">01</span>
+          <h3>프로필 세팅</h3>
+          <p>닉네임과 프로필을 정해요. 처음이어도 순서대로 안내해 드려요.</p>
+        </article>
+        <article class="card flow-step">
+          <span class="flow-num">02</span>
+          <h3>원하는 시간에 접속</h3>
+          <p>정해진 근무 시간 없이, 편한 때에만 접속하면 돼요.</p>
+        </article>
+        <article class="card flow-step">
+          <span class="flow-num">03</span>
+          <h3>1:1 통화</h3>
+          <p>영상 또는 음성으로 대화해요. 얼굴 공개는 본인 선택이에요.</p>
+        </article>
+        <article class="card flow-step">
+          <span class="flow-num">04</span>
+          <h3>적립 · 정산</h3>
+          <p>통화 시간만큼 쌓이고, 1만 원부터 신청 당일 지급돼요.</p>
+        </article>
+      </div>
+
+      <div class="rev-grid">
+        <article class="card rev">
+          <span class="rev-tag">기본 수익</span>
+          <h3>통화 적립</h3>
+          <div class="rev-big">1분 900원</div>
+          <p>1초 15원, 10분 9,000원, 60분 54,000원. 실제로 통화한 시간만큼 자동으로 쌓여요.</p>
+        </article>
+        <article class="card rev">
+          <span class="rev-tag">추가 수익</span>
+          <h3>선물</h3>
+          <div class="rev-big">별도 적립</div>
+          <p>이용자에게 선물을 받으면 선물 수익이 통화 적립금에 별도로 더해져요.</p>
+        </article>
+        <article class="card rev">
+          <span class="rev-tag">추가 수익</span>
+          <h3>유료 게시물 판매</h3>
+          <div class="rev-big">별도 적립</div>
+          <p>유료 게시물을 판매하면 그 수익도 추가로 쌓여요. 통화 외 수익을 만들 수 있어요.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section class="section" id="calculator">
+    <div class="wrap reveal">
+      <span class="eyebrow">내 시간표로 계산해 보기</span>
+      <h2>하루 몇 시간,<br />일주일에 며칠 하실래요?</h2>
+      <p class="lead">실제로 통화한 시간을 넣어 보세요. 통화 1시간 54,000원 기준으로 예상 적립금을 계산해 드려요.</p>
+      <div class="card calc">
+        <div>
+          <div class="calc-control">
+            <div class="calc-head">
+              <label for="hoursRange">하루 통화 시간</label>
+              <output id="hoursOut" for="hoursRange">2시간</output>
+            </div>
+            <input type="range" id="hoursRange" min="0.5" max="6" step="0.5" value="2" aria-describedby="hoursHint" />
+            <p class="calc-hint" id="hoursHint">앱에 접속해 있는 시간이 아니라, 실제로 통화한 시간 기준이에요.</p>
+          </div>
+          <div class="calc-control">
+            <div class="calc-head">
+              <label for="daysRange">일주일에 며칠</label>
+              <output id="daysOut" for="daysRange">3일</output>
+            </div>
+            <input type="range" id="daysRange" min="1" max="7" step="1" value="3" />
+            <p class="calc-hint">전속 계약이 없어서, 본업이나 학업과 병행하며 짧게 활동해도 돼요.</p>
+          </div>
+        </div>
+        <div class="calc-result" aria-live="polite">
+          <div class="cr-label">예상 월 적립금 (4주 기준)</div>
+          <div class="cr-month"><span id="monthAmount">1,296,000</span><small>원</small></div>
+          <div class="cr-rows">
+            <div class="cr-row"><span>하루</span><b id="dayAmount">108,000원</b></div>
+            <div class="cr-row"><span>일주일</span><b id="weekAmount">324,000원</b></div>
+            <div class="cr-row"><span>통화 1시간당</span><b>54,000원</b></div>
+          </div>
+        </div>
+        <p class="calc-formula">
+          계산 방식: 하루 통화 시간 × 54,000원 × 주당 일수 × 4주. 선물·유료 게시물 수익은 포함하지 않았어요.
+          실제 수익은 통화량과 활동 시간대에 따라 달라지며, 위 금액은 보장되는 수익이 아니에요.
+        </p>
+      </div>
+      <div class="cta-row" style="justify-content:center;margin-top:30px">
+        <a class="btn btn-red" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록하기</a>
+        <a class="btn btn-dm" href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">DM 상담하기</a>
+        <button class="btn btn-kakao" type="button" data-copy-kakao>카카오톡 ID 복사</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="section" id="steps" style="background:var(--bg-soft);padding-top:64px;padding-bottom:64px">
+    <div class="wrap reveal">
+      <span class="eyebrow">생각보다 간단해요</span>
+      <h2>상담부터 첫 정산까지<br />네 단계면 돼요</h2>
+      <p class="lead">어느 단계에서도 비용은 들지 않아요. 궁금한 것만 물어보고 그만두셔도 괜찮아요.</p>
+      <div class="steps">
+        <article class="card step">
+          <div class="step-num">1</div>
+          <h3>DM · 카카오톡 상담</h3>
+          <p><a href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener" style="font-weight:800;color:var(--red-dark)">인스타그램 DM</a>이나 카카오톡 ID <b>0825ii</b>로 “모집 글 보고 지원합니다”라고 보내 주세요. 활동 방식부터 천천히 알려드려요.</p>
+        </article>
+        <article class="card step">
+          <div class="step-num">2</div>
+          <h3>파트너 등록</h3>
+          <p><a href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener" style="font-weight:800;color:var(--red-dark)">파트너 등록 링크</a>로 가입해 주세요. 만 19세 이상 본인 확인이 필요해요.</p>
+        </article>
+        <article class="card step">
+          <div class="step-num">3</div>
+          <h3>프로필 세팅 · 첫 통화</h3>
+          <p>등록이 끝나면 알려 주세요. 프로필 세팅, 알림 설정, 첫 통화 방법까지 순서대로 안내해 드려요.</p>
+        </article>
+        <article class="card step">
+          <div class="step-num">4</div>
+          <h3>정산 신청</h3>
+          <p>적립금이 1만 원 이상이면 신청할 수 있고, 신청 당일 1시간 이내에 계좌로 지급돼요.</p>
+        </article>
+      </div>
+      <div class="warn">
+        <span class="warn-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3.5 2.8 20h18.4L12 3.5Z" fill="#fff"/><path d="M12 10v4.4" stroke="#e51f2f" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="17.2" r="1.3" fill="#e51f2f"/></svg>
+        </span>
+        <div>
+          <h3>앱스토어에서 바로 설치해 가입하지 마세요</h3>
+          <p>직접 설치해 가입하면 일반 이용자 계정이 될 수 있어요. 꼭 상담에서 안내하는 <b>파트너 등록 링크</b>를 이용해 주세요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section class="section" id="safety">
+    <div class="wrap reveal">
+      <span class="eyebrow">이것만큼은 확실하게</span>
+      <h2>정산은 빠르게,<br />내 정보는 <span class="hl">안전하게</span></h2>
+      <div class="safety-grid">
+        <article class="card safety">
+          <h3>
+            <span class="s-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="6.5" width="18" height="12" rx="3" stroke="#e51f2f" stroke-width="2.2"/><path d="M3 10.5h18" stroke="#e51f2f" stroke-width="2.2"/><circle cx="17.2" cy="14.8" r="1.4" fill="#e51f2f"/></svg>
+            </span>
+            정산 안내
+          </h3>
+          <ul>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>1만 원 이상</b> 적립되면 정산 신청이 가능해요.</span></li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>신청한 <b>당일 1시간 이내</b>에 등록한 계좌로 즉시 지급돼요.</span></li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>가입비와 교육비는 <b>0원</b>이에요. 시작할 때 내는 돈은 없어요.</span></li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>전속 계약이 없고, <b>원할 때 그만둘 수 있어요.</b></span></li>
+          </ul>
+        </article>
+        <article class="card safety">
+          <h3>
+            <span class="s-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3 5 5.6v5.2c0 4.6 3 8 7 9.7 4-1.7 7-5.1 7-9.7V5.6L12 3Z" stroke="#e51f2f" stroke-width="2.2" stroke-linejoin="round"/><path d="m9 11.6 2.2 2.2L15.4 9.6" stroke="#e51f2f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            개인정보 보호
+          </h3>
+          <ul>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>닉네임으로만</b> 활동해요. 실명과 연락처는 공개되지 않아요.</span></li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>앱 안에서 <b>화면 캡처와 녹화가 차단</b>돼요.</span></li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>불편한 상대는 바로 <b>차단·신고</b>할 수 있어요.</span></li>
+            <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#0a7d4f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>얼굴 공개를 강요하지 않아요. <b>음성 통화, 마스크, 필터</b>도 가능해요.</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REAL TESTIMONIAL (from the partner video) -->
+  <section class="section" id="reviews" style="padding-top:20px">
+    <div class="wrap reveal">
+      <div class="review-panel">
+        <div class="review-in">
+          <span class="review-eyebrow">실제 활동 후기</span>
+          <h2>시작 전에, <span class="hl">3개만</span><br />물어보세요</h2>
+          <p class="lead">영상에서 직접 전한 이야기예요. 실제로 활동 중인 출연자가 가장 많이 받는 질문 세 가지에 답했어요.</p>
+
+          <article class="review-feature">
+            <div>
+              <div class="review-who">
+                <span class="review-avatar" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8.2" r="3.6" fill="#122a9e"/><path d="M4.5 19.6c1.4-3.4 4.1-5 7.5-5s6.1 1.6 7.5 5" stroke="#122a9e" stroke-width="2.4" stroke-linecap="round"/></svg>
+                </span>
+                <span><span class="review-name">영상 출연자</span><br /><span class="review-tag">실제 활동 중</span></span>
+              </div>
+              <p class="review-quote">하루 <b>1~2시간</b> 정도 활동하는데, 지금까지 <b>약 270만 원</b>을 벌었고 곧 300만 원을 채울 예정이에요.</p>
+              <p class="review-sub">인플루언서로 활동하거나 얼굴을 공개해서 되는 거 아니냐는 오해도 있지만, 출연자는 그게 핵심이 아니라고 이야기해요. 본인 역시 큰돈을 버는 극단적인 사례가 아니라고 솔직하게 말해요.</p>
+            </div>
+            <div class="review-stats" aria-label="출연자가 영상에서 밝힌 활동 내용">
+              <div class="review-stat"><small>하루 활동 시간</small><b>1~2시간</b></div>
+              <div class="review-stat hot"><small>지금까지 번 금액</small><b>약 270만 원</b></div>
+              <div class="review-stat"><small>다음 목표</small><b>300만 원</b></div>
+            </div>
+          </article>
+
+          <div class="review-qa-grid">
+            <article class="review-qa">
+              <div class="review-qa-top"><span class="review-qa-num">첫 번째 질문</span><span class="review-check">✓ 수익</span></div>
+              <h3>진짜 벌 수 있어?</h3>
+              <p>출연자는 하루 1~2시간 활동으로 지금까지 <b>약 270만 원</b>을 벌었고, 곧 300만 원을 채울 예정이라고 해요. 다만 본인이 특별히 많이 버는 사례는 아니라고 덧붙였어요.</p>
+            </article>
+            <article class="review-qa">
+              <div class="review-qa-top"><span class="review-qa-num">두 번째 질문</span><span class="review-check">✓ 먹튀</span></div>
+              <h3>먹튀하면 어떡해?</h3>
+              <p>출연자도 처음엔 같은 걱정을 했대요. 그런데 앱이 <b>약 11년</b>째 운영되고 있고, 사람들이 오래 계속하는 데는 이유가 있다며 정상적인 플랫폼이라고 이야기해요.</p>
+            </article>
+            <article class="review-qa">
+              <div class="review-qa-top"><span class="review-qa-num">세 번째 질문</span><span class="review-check">✓ 출금</span></div>
+              <h3>출금은 언제 돼?</h3>
+              <p>월급처럼 한 달을 기다리는 방식이 아니에요. 필요할 때 신청할 수 있고, <b>1만 원 이상</b> 적립되면 신청 <b>당일 1시간 이내</b>에 계좌로 지급돼요.</p>
+            </article>
+          </div>
+
+          <p class="review-disclaimer">출연자 개인의 경험이며, 수익은 활동 시간과 시간대에 따라 사람마다 다를 수 있습니다. 수익이 보장되는 것은 아닙니다.</p>
+          <div class="cta-row" style="justify-content:center;margin-top:26px">
+            <a class="btn btn-red" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록하기</a>
+            <a class="btn btn-dm" href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">DM 상담하기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:var(--bg-soft);padding-top:64px;padding-bottom:64px">
+    <div class="wrap reveal" style="max-width:860px">
+      <span class="eyebrow">궁금한 게 있으시죠?</span>
+      <h2>자주 묻는 질문</h2>
+      <p class="lead">여기 없는 내용은 카카오톡으로 편하게 물어보세요.</p>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span class="q-mark">Q</span>누가 지원할 수 있나요?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-panel">만 19세 이상 성인 여성이라면 누구나 지원할 수 있어요. 경력은 상관없고, 스마트폰 하나만 있으면 시작할 수 있어요.</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span class="q-mark">Q</span>수익은 어떻게 계산되나요?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-panel">실제로 통화한 시간을 기준으로 1초에 15원, 1분에 900원씩 적립돼요. 60분 통화하면 54,000원이고, 선물과 유료 게시물 판매 수익은 별도로 더해져요. 실제 수익은 통화량과 활동 시간대에 따라 달라질 수 있어요.</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span class="q-mark">Q</span>얼굴을 꼭 보여줘야 하나요?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-panel">아니요. 얼굴 공개를 강요하지 않아요. 영상이 부담스러우면 음성으로만 통화하셔도 되고, 마스크나 필터를 사용하는 방법도 있어요.</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span class="q-mark">Q</span>정산은 언제 받을 수 있나요?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-panel">적립금이 1만 원 이상이면 정산 신청이 가능해요. 신청한 당일 1시간 이내에 등록하신 계좌로 즉시 지급해 드려요.</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span class="q-mark">Q</span>가입비나 정해진 근무 시간이 있나요?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-panel">가입비와 교육비는 0원이에요. 전속 계약이나 정해진 근무 시간 없이, 원하는 시간에만 활동하시면 되고 원할 때 그만둘 수 있어요.</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span class="q-mark">Q</span>주변에 알려질까 봐 걱정돼요.<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-panel">활동 닉네임만 보이고 실명과 연락처는 공개되지 않아요. 앱 안에서는 화면 캡처와 녹화가 차단되고, 불편한 상대는 바로 차단·신고할 수 있어요.</div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false"><span class="q-mark">Q</span>어떻게 시작하면 되나요?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-panel"><a href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener" style="font-weight:800;color:var(--red-dark)">인스타그램 DM</a>이나 카카오톡 ID 0825ii로 “모집 글 보고 지원합니다”라고 보내 주세요. <a href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener" style="font-weight:800;color:var(--red-dark)">파트너 등록 링크</a>로 가입하신 뒤 알려 주시면, 프로필 세팅부터 첫 통화까지 순서대로 안내해 드려요. 앱스토어에서 바로 설치해 가입하면 일반 이용자 계정이 될 수 있으니 주의해 주세요.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section" id="contact">
+    <div class="wrap reveal">
+      <div class="final">
+        <div class="final-in">
+          <div>
+            <h2>부담 갖지 말고<br />편하게 물어보세요</h2>
+            <p class="lead">상담만 받아보고 결정하셔도 괜찮아요. “모집 글 보고 지원합니다”라고 보내 주시면 가입 절차와 활동 방법을 순서대로 안내해 드려요.</p>
+            <div class="chips" style="margin-top:24px">
+              <span class="chip">✓ 가입비·교육비 0원</span>
+              <span class="chip">✓ 만 19세 이상</span>
+              <span class="chip">✓ 원하는 시간에만 활동</span>
+            </div>
+            <div class="final-cta-row">
+              <a class="btn btn-red" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록하기</a>
+              <a class="btn btn-dm" href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">DM 상담하기</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <h3>카카오톡 상담</h3>
+            <p>ID를 복사해서 카카오톡에서 친구 추가 후 메시지를 보내 주세요.</p>
+            <div class="id-row">
+              <div class="id-box"><small>카카오톡 ID</small><b>0825ii</b></div>
+              <button class="copy-btn" type="button" data-copy-kakao>복사하기</button>
+            </div>
+            <div class="copy-msg" id="copyMsg" role="status" aria-live="polite"></div>
+            <div class="contact-links">
+              <a href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">@camtalkpartner<span>DM 상담하기</span></a>
+              <a href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록 링크<span>새 창</span></a>
+              <a href="mailto:camtalkpartner@gmail.com?subject=%EC%BA%A0%ED%86%A1%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4%20%EC%A7%80%EC%9B%90%20%EB%AC%B8%EC%9D%98">camtalkpartner@gmail.com<span>이메일 문의</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-brand">캠톡파트너스</div>
+    <p>만 19세 이상 성인 여성을 대상으로 하는 크리에이터 모집 안내 페이지예요.</p>
+    <p>페이지의 수익 예시는 통화 1분 900원 기준으로 계산한 예상치이며, 실제 수익은 통화량과 활동 시간대에 따라 달라질 수 있어요. 수익을 보장하지 않아요.</p>
+    <p>문의: 카카오톡 ID 0825ii · camtalkpartner@gmail.com</p>
+  </div>
+</footer>
+
+<div class="bottom-bar" aria-label="빠른 상담·등록">
+  <a class="bb-dm" href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="#fff" stroke-width="2.1"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="2.1"/><circle cx="17.2" cy="6.8" r="1.35" fill="#fff"/></svg>
+    DM 상담하기
+  </a>
+  <a class="bb-partner" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록하기</a>
 </div>
-</section>
 
-<style>
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
-.bar{border-radius:16px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end}
-.bar small{font-size:14px;color:var(--muted);font-weight:600}
-.bar strong{font-size:clamp(24px,6vw,34px);line-height:1.2}
-.times{margin-top:20px;text-align:center;font-size:18px;color:var(--muted)}
-.times b{font-size:40px;color:var(--accent);font-weight:800}
-</style>
-<section class="wrap">
-<p class="eyebrow">같은 1시간이라도</p>
-<h2>최저시급 알바 5시간 몫을<br>1시간 통화로</h2>
-<div class="vs" style="margin-top:24px">
-<div class="bar" style="background:var(--surface2);height:120px"><small>2026년 최저시급</small><strong>10,320원</strong></div>
-<div class="bar" style="background:var(--accent-soft);height:240px"><small>캠톡커 1시간 통화 · 선물 별도</small><strong style="color:var(--accent)">54,000원</strong></div>
-</div>
-<p class="times">약 <b>5.2</b>배</p>
-<p class="note" style="text-align:center">매장에 나가지 않아도, 정해진 스케줄이 없어도 괜찮아요. 집에서 원할 때 켜면 돼요.</p>
-</section>
-
-<style>
-.tl{list-style:none;margin:0;padding:0;position:relative}
-.tl::before{content:"";position:absolute;left:58px;top:8px;bottom:8px;width:2px;background:var(--line)}
-.tl li{display:grid;grid-template-columns:48px 1fr auto;gap:20px;align-items:start;padding:12px 0;position:relative}
-.tl time{font-weight:700;font-size:15px;color:var(--muted);padding-top:2px}
-.tl li::after{content:"";position:absolute;left:53px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
-.tl b{display:block;font-size:17px}
-.tl span{color:var(--muted);font-size:15px}
-.tl em{font-style:normal;font-weight:800;color:var(--accent);white-space:nowrap;padding-top:2px}
-.total{margin-top:16px;padding:18px 20px;border-radius:16px;background:var(--accent-soft);display:flex;justify-content:space-between;align-items:center;font-weight:700}
-.total strong{font-size:26px;color:var(--accent)}
-</style>
-<section class="wrap">
-<p class="eyebrow">어느 오후의 3시간</p>
-<h2>하루를 같이 따라가 볼까요?</h2>
-<p class="lead">오후 1시에 켜서 4시에 끄는 하루를 예시로 보여드릴게요. 통화 수익만 계산했어요.</p>
-<ol class="tl">
-<li><time>13:00</time><div><b>앱 접속 · 프로필 정리</b><span>오늘 활동을 시작해요.</span></div><em></em></li>
-<li><time>13:05</time><div><b>첫 영상통화 25분</b><span>처음 만난 이용자와 가볍게 대화해요.</span></div><em>+22,500원</em></li>
-<li><time>13:45</time><div><b>영상통화 38분</b><span>지난주에 통화했던 분이 다시 찾아왔어요.</span></div><em>+34,200원</em></li>
-<li><time>14:50</time><div><b>영상통화 45분</b><span>오늘 가장 긴 통화예요.</span></div><em>+40,500원</em></li>
-<li><time>15:42</time><div><b>영상통화 18분 · 마무리</b><span>4시에 앱을 끄고 출금을 신청해요.</span></div><em>+16,200원</em></li>
-</ol>
-<div class="total"><span>오늘 통화 126분</span><strong>113,400원</strong></div>
-<p class="note">이해를 돕기 위한 예시이며 실제 통화량은 날마다 달라요. 선물 수익은 따로 더해져요.</p>
-</section>
-
-<style>
-.calc{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px}
-.calc label{display:flex;justify-content:space-between;font-weight:700;margin-top:8px}
-.calc label span{color:var(--accent)}
-.calc input{width:100%;accent-color:var(--accent);margin:10px 0 14px}
-.result{margin-top:12px;padding:22px;border-radius:16px;background:var(--accent-soft);text-align:center}
-.result strong{display:block;font-size:36px;color:var(--accent);line-height:1.3}
-.split{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
-.split div{background:var(--surface2);border-radius:12px;padding:10px;text-align:center;font-size:14px;color:var(--muted)}
-.split b{display:block;color:var(--text);font-size:16px}
-.formula{margin-top:14px;font-size:14px;color:var(--muted);text-align:center}
-</style>
-<section class="wrap">
-<p class="eyebrow">숨김없이 보여드려요</p>
-<h2>내 시간표를 넣으면<br>한 달 수익이 나와요</h2>
-<p class="lead">앱에 접속해 있는 시간이 아니라, 실제로 영상통화를 한 시간을 넣어 주세요.</p>
-<div class="calc">
-<label for="h">하루 통화 시간 <span id="hv">3시간</span></label>
-<input id="h" type="range" min="1" max="8" value="3">
-<label for="d">일주일에 며칠 <span id="dv">5일</span></label>
-<input id="d" type="range" min="1" max="7" value="5">
-<div class="result">예상 월 수익<strong id="out">약 351만 원</strong></div>
-<div class="split"><div>하루<b id="o1">162,000원</b></div><div>일주일<b id="o2">810,000원</b></div><div>1시간<b>54,000원</b></div></div>
-<p class="formula" id="fx">54,000원 × 하루 3시간 × 주 5일 × 4.33주</p>
-</div>
-<p class="note">선물·콘텐츠 판매 수익은 따로 더해져요. 수익은 활동량에 따라 달라지며 보장되지 않아요.</p>
 <script>
-(function(){var h=document.getElementById('h'),d=document.getElementById('d');function f(n){return n.toLocaleString('ko-KR')+'원'}function u(){var day=h.value*54000,wk=day*d.value,m=Math.round(wk*4.33/10000);document.getElementById('hv').textContent=h.value+'시간';document.getElementById('dv').textContent=d.value+'일';document.getElementById('out').textContent='약 '+m.toLocaleString('ko-KR')+'만 원';document.getElementById('o1').textContent=f(day);document.getElementById('o2').textContent=f(wk);document.getElementById('fx').textContent='54,000원 × 하루 '+h.value+'시간 × 주 '+d.value+'일 × 4.33주';}h.oninput=u;d.oninput=u;})();
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function fmt(n){ return n.toLocaleString("ko-KR"); }
+
+  /* ticker: duplicate content for a seamless loop */
+  var track = document.getElementById("tickerTrack");
+  if (track && !reduced) track.innerHTML += track.innerHTML;
+
+  /* hero call timer: +15 KRW per second, starting at 12:30 = 11,250 KRW */
+  var seconds = 750;
+  var timerEl = document.getElementById("callTimer");
+  var amountEl = document.getElementById("callAmount");
+  var floatEl = document.getElementById("floatAmount");
+  function renderCall(){
+    var m = Math.floor(seconds / 60), s = seconds % 60;
+    timerEl.textContent = m + ":" + (s < 10 ? "0" : "") + s;
+    var amt = fmt(seconds * 15) + "원";
+    amountEl.textContent = amt;
+    floatEl.textContent = amt;
+  }
+  renderCall();
+  if (!reduced) setInterval(function(){ seconds++; renderCall(); }, 1000);
+
+  /* earnings calculator */
+  var RATE = 54000;
+  var hours = document.getElementById("hoursRange");
+  var days = document.getElementById("daysRange");
+  var hoursOut = document.getElementById("hoursOut");
+  var daysOut = document.getElementById("daysOut");
+  var dayAmount = document.getElementById("dayAmount");
+  var weekAmount = document.getElementById("weekAmount");
+  var monthAmount = document.getElementById("monthAmount");
+  function paintRange(el){
+    var pct = (el.value - el.min) / (el.max - el.min) * 100;
+    el.style.setProperty("--fill", pct + "%");
+  }
+  function calc(){
+    var h = parseFloat(hours.value), d = parseInt(days.value, 10);
+    hoursOut.textContent = (h % 1 === 0 ? h : h.toFixed(1)) + "시간";
+    daysOut.textContent = d + "일";
+    var day = h * RATE, week = day * d, month = week * 4;
+    dayAmount.textContent = fmt(day) + "원";
+    weekAmount.textContent = fmt(week) + "원";
+    monthAmount.textContent = fmt(month);
+    paintRange(hours); paintRange(days);
+  }
+  hours.addEventListener("input", calc);
+  days.addEventListener("input", calc);
+  calc();
+
+  /* FAQ accordion */
+  document.querySelectorAll(".faq > button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var item = btn.parentElement;
+      var willOpen = !item.classList.contains("open");
+      document.querySelectorAll(".faq.open").forEach(function(open){
+        open.classList.remove("open");
+        open.querySelector("button").setAttribute("aria-expanded", "false");
+      });
+      if (willOpen){
+        item.classList.add("open");
+        btn.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+
+  /* copy KakaoTalk ID */
+  var KAKAO_ID = "0825ii";
+  var copyMsg = document.getElementById("copyMsg");
+  function copyId(){
+    function done(){
+      copyMsg.textContent = "카카오톡 ID " + KAKAO_ID + "가 복사됐어요. 카카오톡에서 친구 추가 후 “모집 글 보고 지원합니다”라고 보내 주세요.";
+      var contact = document.getElementById("contact");
+      if (contact) contact.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
+    }
+    function fail(){
+      copyMsg.textContent = "복사가 안 됐어요. 카카오톡 ID " + KAKAO_ID + "를 직접 입력해 주세요.";
+      document.getElementById("contact").scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(KAKAO_ID).then(done, function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      try{
+        var ta = document.createElement("textarea");
+        ta.value = KAKAO_ID;
+        ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        ok ? done() : fail();
+      }catch(e){ fail(); }
+    }
+  }
+  document.querySelectorAll("[data-copy-kakao]").forEach(function(el){
+    el.addEventListener("click", copyId);
+  });
+
+  /* reveal on scroll + sample-day total counting as items appear */
+  var revealEls = document.querySelectorAll(".reveal");
+  if (reduced || !("IntersectionObserver" in window)){
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+    finishDay();
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+
+    finishDay();
+  }
+  function finishDay(){
+    document.querySelectorAll(".tl-item").forEach(function(el){ el.classList.add("done"); });
+    document.getElementById("dayTotal").textContent = "54,000원";
+    document.getElementById("dayFill").style.width = "100%";
+  }
+})();
 </script>
-</section>
-
-<style>
-.stat{font-size:30px;font-weight:800;color:var(--accent);margin:0 0 2px;line-height:1.3}
-</style>
-<section class="wrap">
-<p class="eyebrow">솔직한 이야기</p>
-<h2>현실적인 숫자로 말씀드려요</h2>
-<p class="lead">"월 천만 원" 같은 광고는 하루 12시간씩 매일 통화한 극단적인 경우예요. 하루 2~3시간, 주 5일 활동하면 월 230~350만 원 정도가 현실적인 숫자예요.</p>
-<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
-<div class="card"><p class="stat">2015년</p><p>부터 운영 중인 플랫폼</p></div>
-<div class="card"><p class="stat">5억+</p><p>누적 영상 연결</p></div>
-<div class="card"><p class="stat">30만 명</p><p>가입 회원</p></div>
-<div class="card"><p class="stat">210억 원</p><p>연 매출</p></div>
-</div>
-<p class="note">캠톡 공식 발표 수치 기준</p>
-</section>
-
-<section class="wrap" style="text-align:center">
-<p class="eyebrow">캠톡 앱</p>
-<h2>캠톡커와 팬을 위한 공간</h2>
-<img src="images/camtalk-app.jpg" alt="캠톡 앱 화면과 아이콘, 캠톡커와 팬을 위한 공간" style="display:block;width:100%;max-width:588px;height:auto;margin:20px auto 0;border-radius:16px">
-<div style="max-width:320px;margin:24px auto 0;display:flex"><a class="btn p" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록</a></div>
-</section>
-
-<style>
-.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.checks li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.checks b{display:block;margin-bottom:4px;font-size:17px}
-.checks span{color:var(--muted);font-size:15px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:20px}
-.box{border-radius:18px;padding:22px}
-.box h3{margin:0 0 12px;font-size:19px}
-.box ul{margin:0;padding:0;list-style:none}
-.box li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
-.box li:first-child{border-top:0}
-.box li b{color:var(--text)}
-</style>
-<section class="wrap">
-<p class="eyebrow">이것만큼은 확실하게</p>
-<h2>"누가 알아보면 어떡하지?"<br>그 걱정, 저희가 먼저 해요</h2>
-<ul class="checks" style="margin-top:20px">
-<li><b>얼굴 비공개 활동 가능</b><span>마스크나 필터를 쓰고 활동하는 분이 많아요.</span></li>
-<li><b>앱 안 캡처·녹화 차단</b><span>캠톡 앱 기본 기능으로 화면 캡처와 녹화를 막아요.</span></li>
-<li><b>포렌식 워터마킹</b><span>유출되면 출처를 추적할 수 있어요.</span></li>
-<li><b>실명·연락처 비공개</b><span>상대에게는 활동 닉네임만 보여요.</span></li>
-<li><b>불쾌한 상대는 바로 차단·신고</b><span>버튼 한 번으로 즉시 차단돼요.</span></li>
-<li><b>1:1 전담 매니저</b><span>첫 상담부터 활동까지 전담 매니저가 함께해요.</span></li>
-</ul>
-<div class="two">
-<div class="box" style="background:var(--surface2)"><h3>이런 곳은 피하세요</h3><ul>
-<li><b>가입비·보증금·교육비 요구</b> 정상적인 곳은 시작할 때 돈을 받지 않아요.</li>
-<li><b>정산을 미루거나 조건을 붙임</b> 출금에 까다로운 조건이 붙으면 위험 신호예요.</li>
-<li><b>수수료를 설명하지 않음</b> 얼마가 왜 빠지는지 답하지 못하면 다시 생각하세요.</li>
-<li><b>활동 시간 강요·위약금</b> 그만두고 싶을 때 그만둘 수 없다면 부업이 아니에요.</li>
-</ul></div>
-<div class="box" style="background:var(--accent-soft)"><h3>캠톡파트너스의 약속</h3><ul>
-<li><b>가입비·교육비 0원</b> 상담부터 활동까지 비용을 받지 않아요.</li>
-<li><b>당일 즉시 정산</b> 신청한 당일 1시간 이내 지급돼요.</li>
-<li><b>계약·위약금 없음</b> 의무 시간 없이 원할 때 멈출 수 있어요.</li>
-<li><b>전담 매니저 1:1 관리</b> 세팅부터 고민 상담까지 함께해요.</li>
-</ul></div>
-</div>
-</section>
-
-<style>
-.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:16px;scrollbar-width:none}
-.filters::-webkit-scrollbar{display:none}
-.filters button{flex:none;font:inherit;font-size:15px;font-weight:700;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
-.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,320px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.rail>article{scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
-.rail>article[hidden]{display:none}
-.who{display:flex;align-items:center;gap:12px}
-.av{width:44px;height:44px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:18px;flex:none}
-.who b{display:block;font-size:16px}
-.who small{color:var(--muted);font-size:14px}
-.money{background:var(--surface2);border-radius:14px;padding:12px 14px}
-.money small{display:block;color:var(--muted);font-size:13px;font-weight:600}
-.money strong{font-size:26px;color:var(--accent)}
-.rail h3{margin:0;font-size:18px;line-height:1.4}
-.rail dl{margin:0}
-.rail dt{font-size:13px;font-weight:700;color:var(--accent);margin-top:4px}
-.rail dd{margin:2px 0 0;color:var(--muted);font-size:15px}
-.ex-tag{align-self:flex-start;margin-top:auto;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
-.hint{font-size:13px;color:var(--muted);margin:8px 0 0}
-</style>
-<section class="wrap">
-<p class="eyebrow">나랑 비슷한 사람은 어떨까?</p>
-<h2>상황별로 이렇게 시작해요</h2>
-<p class="lead">직업과 고민에 따라 활동 요일과 시간을 정리했어요. 실제 후기가 아니라 이해를 돕기 위한 예시예요.</p>
-<div class="filters" role="group" aria-label="상황별 보기">
-<button type="button" data-f="all" aria-pressed="true">전체 6</button>
-<button type="button" data-f="work" aria-pressed="false">직장인·부업 2</button>
-<button type="button" data-f="study" aria-pressed="false">학생·취준 2</button>
-<button type="button" data-f="home" aria-pressed="false">재택·크리에이터 2</button>
-</div>
-<div class="rail" id="rail">
-<article data-c="work"><div class="who"><span class="av">직</span><div><b>직장인</b><small>20대 후반 · 자취 2년 차</small></div></div>
-<div class="money"><small>주 4일 · 하루 2시간 · 저녁 9~11시</small><strong>월 약 187만 원</strong></div>
-<h3>월세 내고 나면 남는 게 없던 월급에 숨통이 트여요</h3>
-<dl><dt>고민</dt><dd>월급은 그대로인데 월세와 생활비가 올라 매달 빠듯해요. 야근을 해도 수입은 늘지 않아요.</dd><dt>이렇게 해결</dt><dd>퇴근하고 씻은 뒤 집에서 2시간만 활동해요. 출퇴근이 따로 없어서 체력 부담이 적어요.</dd></dl>
-<span class="ex-tag">예시 · 계산값</span></article>
-
-<article data-c="work"><div class="who"><span class="av">자</span><div><b>자영업 부업</b><small>30대 초반 · 매장 운영</small></div></div>
-<div class="money"><small>주 5일 · 하루 2시간 · 마감 후</small><strong>월 약 234만 원</strong></div>
-<h3>매출이 들쭉날쭉한 달에도 고정 수입이 받쳐줘요</h3>
-<dl><dt>고민</dt><dd>본업 매출이 달마다 크게 달라서 임대료와 고정비를 낼 때마다 불안해요.</dd><dt>이렇게 해결</dt><dd>가게 문을 닫고 집에 와서 2시간씩 활동해요. 비수기에도 생활비 걱정을 덜어요.</dd></dl>
-<span class="ex-tag">예시 · 계산값</span></article>
-
-<article data-c="study"><div class="who"><span class="av">대</span><div><b>대학생</b><small>20대 초반 · 자취</small></div></div>
-<div class="money"><small>주말 2일 · 하루 3시간 · 오후</small><strong>월 약 140만 원</strong></div>
-<h3>학자금 걱정에 주말 내내 서서 일하던 알바를 정리했어요</h3>
-<dl><dt>고민</dt><dd>학자금과 생활비 부담이 큰데, 수업 때문에 고정 알바 시간을 맞추기 어려워요.</dd><dt>이렇게 해결</dt><dd>주말 오후에만 활동하고, 시험 기간에는 눈치 보지 않고 쉬어요.</dd></dl>
-<span class="ex-tag">예시 · 계산값</span></article>
-
-<article data-c="study"><div class="who"><span class="av">취</span><div><b>취업 준비생</b><small>20대 중반 · 이직 준비</small></div></div>
-<div class="money"><small>주 4일 · 하루 2시간 · 저녁</small><strong>월 약 187만 원</strong></div>
-<h3>공부 흐름을 끊지 않고 생활비를 마련해요</h3>
-<dl><dt>고민</dt><dd>준비 기간이 길어지면서 생활비가 가장 걱정이에요. 알바까지 하기엔 공부 시간이 부족해요.</dd><dt>이렇게 해결</dt><dd>낮에는 공부하고 저녁에 2시간만 활동해요. 면접이 있는 주에는 쉬어 가요.</dd></dl>
-<span class="ex-tag">예시 · 계산값</span></article>
-
-<article data-c="home"><div class="who"><span class="av">재</span><div><b>재택알바</b><small>30대 · 육아 중</small></div></div>
-<div class="money"><small>주 3일 · 하루 2시간 · 아이 재운 뒤</small><strong>월 약 140만 원</strong></div>
-<h3>집을 비울 수 없어도 내 수입을 만들 수 있어요</h3>
-<dl><dt>고민</dt><dd>아이 때문에 집을 오래 비울 수 없어서 밖에서 하는 일을 구하기 어려워요.</dd><dt>이렇게 해결</dt><dd>아이를 재운 뒤 집에서 스마트폰으로 활동해요. 상황에 따라 요일을 바꿔도 괜찮아요.</dd></dl>
-<span class="ex-tag">예시 · 계산값</span></article>
-
-<article data-c="home"><div class="who"><span class="av">크</span><div><b>크리에이터 경험자</b><small>20대 후반 · 방송 경험 2년</small></div></div>
-<div class="money"><small>주 5일 · 하루 4시간 · 밤 시간대</small><strong>월 약 468만 원</strong></div>
-<h3>늦은 정산과 큰 수수료 걱정 없이 활동해요</h3>
-<dl><dt>고민</dt><dd>방송 경험은 있지만 정산이 늦고 수수료가 커서 수입이 불안정해요.</dd><dt>이렇게 해결</dt><dd>익숙한 카메라 앞 활동을 1:1 영상통화로 이어 가요. 같은 시간대에 꾸준히 접속하며 단골을 만들어요.</dd></dl>
-<span class="ex-tag">예시 · 계산값</span></article>
-</div>
-<p class="hint">옆으로 넘겨보세요 →</p>
-<p class="note">금액은 영상통화 연결 시간 × 54,000원 × 주 활동일 × 4.33주로 계산한 값이에요. 실제 수익은 활동 시간과 시간대에 따라 차이가 크고 보장되지 않아요.</p>
-<script>
-(function(){var bs=document.querySelectorAll('.filters button'),cs=document.querySelectorAll('#rail article');bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});var f=b.dataset.f;cs.forEach(function(c){c.hidden=!(f==='all'||c.dataset.c===f)});document.getElementById('rail').scrollLeft=0;}});})();
-</script>
-</section>
-
-<style>
-table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:16px;overflow:hidden;font-size:16px}
-th,td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left}
-th{background:var(--accent-soft)}
-td:nth-child(2){font-weight:700;color:var(--accent)}
-</style>
-<section class="wrap">
-<p class="eyebrow">비교</p>
-<h2>일반 부업과 비교해 보세요</h2>
-<div style="overflow-x:auto">
-<table>
-<tr><th>항목</th><th>캠톡파트너스</th><th>일반 부업</th></tr>
-<tr><td>시급</td><td>54,000원 + α</td><td>1만 원대</td></tr>
-<tr><td>정산</td><td>당일 1시간 이내</td><td>월말·격주</td></tr>
-<tr><td>출퇴근</td><td>내 방에서 바로</td><td>매일 이동</td></tr>
-<tr><td>시작 비용</td><td>0원</td><td>유니폼·교육비</td></tr>
-<tr><td>활동 시간</td><td>100% 자율</td><td>고정 시프트</td></tr>
-<tr><td>응대</td><td>1:1 영상통화</td><td>손님·컴플레인 응대</td></tr>
-</table>
-</div>
-<p class="note">시급은 영상통화 연결 시간 기준, 일반 부업은 편의점·카페·배달 기준이에요.</p>
-</section>
-
-<style>
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;counter-reset:s;padding-bottom:8px}
-.steps li{scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:s}
-.steps li::before{content:counter(s);display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;margin-bottom:12px}
-.steps b{display:block;margin-bottom:4px;font-size:17px}
-.steps span{color:var(--muted);font-size:15px}
-.warn{margin-top:20px;border-left:4px solid var(--accent);background:var(--surface);border-radius:12px;padding:16px 18px}
-.warn b{display:block;margin-bottom:4px}
-.warn span{color:var(--muted);font-size:15px}
-</style>
-<section class="wrap">
-<p class="eyebrow">생각보다 간단해요</p>
-<h2>상담부터 첫 정산까지<br>딱 4단계면 돼요</h2>
-<p class="lead">어느 단계에서도 돈 드는 일은 없어요. 궁금한 것만 물어보고 그만두셔도 정말 괜찮아요.</p>
-<ol class="steps">
-<li><b>인스타그램 DM 상담</b><span>활동 방식과 수익 구조를 먼저 듣고, 나에게 맞는지 판단하세요.</span></li>
-<li><b>파트너 등록</b><span>만 19세 이상 본인 확인으로 등록해요.</span></li>
-<li><b>온보딩 가이드</b><span>알림 설정, 프로필, 첫 통화 준비까지 매니저가 안내해요.</span></li>
-<li><b>활동 & 당일 즉시 정산</b><span>원하는 시간에 통화하고, 정산 신청 당일 1시간 이내 지급받아요.</span></li>
-</ol>
-<p class="hint">옆으로 넘겨보세요 →</p>
-<div class="warn"><b>앱스토어에서 먼저 설치하지 마세요</b><span>앱에 직접 가입하면 일반 이용자 계정이 되어 수익을 받을 수 없어요. 꼭 '파트너 등록' 버튼이나 상담에서 받은 링크로 설치해 주세요.</span></div>
-</section>
-
-<style>
-details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:28px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:22px;color:var(--accent);flex:none}
-details[open] summary::after{content:"−"}
-details p{margin:12px 0 0;color:var(--muted);font-size:16px}
-</style>
-<section class="wrap">
-<p class="eyebrow">궁금한 게 있으시죠?</p>
-<h2>자주 묻는 질문</h2>
-<p class="lead">의심이 드셔도 괜찮아요. 솔직하게 답할게요.</p>
-<details open><summary>정말 시작 비용이 0원인가요?</summary><p>네. 가입비, 교육비, 보증금, 장비 구매 모두 0원이고 위약금도 없어요. 원할 때 언제든 그만둘 수 있어요.</p></details>
-<details><summary>얼굴을 꼭 공개해야 하나요?</summary><p>본인 선택이에요. 마스크나 필터를 쓰고 활동하는 분이 많고, 캠톡이 공식으로 허용하는 방식이에요.</p></details>
-<details><summary>신원이나 연락처가 상대방에게 보이나요?</summary><p>상대에게는 활동 닉네임만 보여요. 실명, 전화번호, 주소 같은 개인정보는 비공개로 보호돼요.</p></details>
-<details><summary>정산은 언제, 어떻게 받나요?</summary><p>신청한 당일 1시간 이내 즉시 지급돼요. 캠톡 앱에서 포인트를 현금으로 출금 신청하면 1시간 이내 통장에 들어와요.</p></details>
-<details><summary>활동 시간이 정해져 있나요?</summary><p>100% 자유 시간제예요. 원하는 시간에 앱을 켜고 활동하면 되고, 수익은 영상통화가 연결된 시간 기준으로 계산돼요.</p></details>
-<details><summary>경력이나 장비가 없어도 되나요?</summary><p>스마트폰 하나로 시작할 수 있어요. 카메라와 조명은 선택이고, 온보딩에서 하나씩 안내해 드려요.</p></details>
-<details><summary>그만둘 때 위약금이 있나요?</summary><p>위약금 0원, 약정 기간도 없어요. 원할 때 언제든 그만둘 수 있어요.</p></details>
-</section>
-
-<style>
-.end{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}
-.end .card{display:flex;flex-direction:column;gap:10px}
-.end .card .btn{flex:none;margin-top:auto}
-.end small{color:var(--muted);font-size:14px}
-</style>
-<section class="wrap">
-<p class="eyebrow">무료 상담 · 비밀 보장</p>
-<h2>부담 갖지 말고<br>편하게 물어보세요</h2>
-<p class="lead">상담만 받아보셔도 괜찮아요. 준비가 됐다면 바로 시작하셔도 되고요.</p>
-<div class="end">
-<div class="card" style="background:var(--accent-soft);border-color:transparent"><span class="eyebrow" style="margin:0">준비됐다면</span><h3>파트너 등록</h3><p>전용 링크로 앱을 설치하고 가입하면 캠톡파트너스 소속으로 등록돼요.</p><a class="btn p" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록</a><small>가입비 0원 · 언제든 그만둬도 OK</small></div>
-<div class="card"><span class="eyebrow" style="margin:0">궁금한 게 있다면</span><h3>상담하기</h3><p>어떤 질문이든 괜찮아요. 전담 매니저가 천천히 듣고 차근차근 알려드려요.</p><a class="btn s" href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">인스타그램 DM 상담</a><small>카카오톡 상담 ID: 0825ii<br>캠톡파트너스 <a href="tel:01059613874">010-5961-3874</a></small></div>
-</div>
-<p style="margin:40px 0 0;font-size:12px;color:var(--muted);text-align:center">© 2026 캠톡파트너스 All rights reserved</p>
-</section>
-
-<nav class="mbar" aria-label="빠른 상담">
-<a class="btn p" href="https://www.instagram.com/camtalkpartner/" target="_blank" rel="noopener">DM 상담하기</a>
-<a class="btn s" href="https://link.camtalk.kr/gg/262880153" target="_blank" rel="noopener">파트너 등록</a>
-</nav>
 </body>
 </html>
