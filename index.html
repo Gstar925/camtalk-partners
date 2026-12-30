@@ -359,32 +359,22 @@
   }
   .contact-links a span{color:rgba(255,255,255,.65);font-size:12.5px;font-weight:700;flex:none}
   @media (max-width:900px){.final-in{grid-template-columns:1fr;gap:28px}.final{padding:40px 24px}}
-  footer{padding:44px 0 54px;color:var(--muted);font-size:13px;font-weight:600}
-  footer .f-brand{font-weight:800;color:var(--ink-2);font-size:15px;margin-bottom:10px}
-  footer p{margin:5px 0;word-break:keep-all}
-  .biz-info{
-    background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-sm);
-    padding:26px 28px;margin:20px 0 24px;
+  /* plain legal footer, as in the reference screenshot */
+  footer{
+    background:#f4e9ec;color:#716171;text-align:left;
+    padding:56px 0 64px;font-size:15px;font-weight:500;line-height:1.75;
   }
-  .biz-info-head{display:flex;align-items:center;gap:12px;margin-bottom:20px}
-  .biz-info-icon{
-    width:42px;height:42px;border-radius:13px;background:var(--pink-soft);
-    display:grid;place-items:center;flex:none;
-  }
-  .biz-info h2{font-size:19px;line-height:1.3;letter-spacing:-.02em;margin:0;color:var(--ink)}
-  .biz-info dl{
-    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px;margin:0;
-  }
-  .biz-info dt{font-size:12.5px;font-weight:800;color:var(--muted);margin-bottom:4px}
-  .biz-info dd{
-    margin:0;font-size:15.5px;font-weight:700;color:var(--ink-2);
-    line-height:1.5;word-break:keep-all;overflow-wrap:break-word;
-  }
-  .biz-info dd.biz-number{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+  footer .legal{max-width:860px}
+  footer p{margin:0 0 14px;word-break:keep-all;overflow-wrap:break-word}
+  footer .legal-biz p{margin-bottom:16px}
+  footer .legal-biz .sep{display:inline-block;width:2.2em}
+  footer .legal-contact{margin-top:26px}
+  footer .legal-contact a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+  footer .legal-disclaimer{margin-top:34px;line-height:1.9}
+  footer .legal-copy{margin:38px 0 0}
   @media (max-width:640px){
-    .biz-info{padding:22px 20px;border-radius:20px}
-    .biz-info dl{grid-template-columns:1fr;gap:15px}
-    .biz-info dd{font-size:15px}
+    footer{padding:44px 0 52px;font-size:14.5px}
+    footer .legal-biz .sep{width:1.4em}
   }
 
   /* ---------- DM / partner CTAs, app image ---------- */
@@ -1074,38 +1064,18 @@
 
 </main>
 
-<footer>
+<footer id="business-info">
   <div class="wrap">
-    <div class="f-brand">캠톡파트너스</div>
-    <section class="biz-info" id="business-info" aria-labelledby="bizInfoTitle">
-      <div class="biz-info-head">
-        <span class="biz-info-icon" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3 5 5.6v5.2c0 4.6 3 8 7 9.7 4-1.7 7-5.1 7-9.7V5.6L12 3Z" stroke="#e51f2f" stroke-width="2.2" stroke-linejoin="round"/><path d="m9 11.6 2.2 2.2 4.2-4.2" stroke="#e51f2f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span>
-        <h2 id="bizInfoTitle">사업자 정보</h2>
+    <div class="legal">
+      <div class="legal-biz">
+        <p>상호 주식회사 비트바이트솔루션<span class="sep" aria-hidden="true"></span>대표 황성기</p>
+        <p>사업자등록번호 198-81-02361</p>
+        <p>주소 서울특별시 강남구 논현로154길 10, 2층 203호 (신사동)</p>
       </div>
-      <dl>
-        <div>
-          <dt>상호</dt>
-          <dd>주식회사 비트바이트솔루션 (bitbitesolution Inc.)</dd>
-        </div>
-        <div>
-          <dt>대표자</dt>
-          <dd>황성기</dd>
-        </div>
-        <div>
-          <dt>사업자등록번호</dt>
-          <dd class="biz-number">198-81-02361</dd>
-        </div>
-        <div>
-          <dt>사업장 주소</dt>
-          <dd>서울특별시 강남구 논현로154길 10, 2층 203호 (신사동)</dd>
-        </div>
-      </dl>
-    </section>
-    <p>만 19세 이상 성인 여성을 대상으로 하는 크리에이터 모집 안내 페이지예요.</p>
-    <p>페이지의 수익 예시는 통화 1분 900원 기준으로 계산한 예상치이며, 실제 수익은 통화량과 활동 시간대에 따라 달라질 수 있어요. 수익을 보장하지 않아요.</p>
-    <p>문의: 카카오톡 ID 0825ii · camtalkpartner@gmail.com</p>
+      <p class="legal-contact">문의 카카오톡 ID 0825ii · <a href="mailto:camtalkpartner@gmail.com?subject=%EC%BA%A0%ED%86%A1%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4%20%EC%A7%80%EC%9B%90%20%EB%AC%B8%EC%9D%98">camtalkpartner@gmail.com</a></p>
+      <p class="legal-disclaimer">본 페이지는 만 19세 이상 성인만 지원할 수 있습니다. 페이지의 수익 예시와 계산 결과는 이해를 돕기 위한 가정치이며, 실제 수익은 활동 시간·시간대·통화 연결 비율에 따라 달라집니다. 수익은 보장되지 않습니다.</p>
+      <p class="legal-copy">© 2026 캠톡파트너스. All rights reserved.</p>
+    </div>
   </div>
 </footer>
 
