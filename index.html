@@ -362,6 +362,30 @@
   footer{padding:44px 0 54px;color:var(--muted);font-size:13px;font-weight:600}
   footer .f-brand{font-weight:800;color:var(--ink-2);font-size:15px;margin-bottom:10px}
   footer p{margin:5px 0;word-break:keep-all}
+  .biz-info{
+    background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-sm);
+    padding:26px 28px;margin:20px 0 24px;
+  }
+  .biz-info-head{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+  .biz-info-icon{
+    width:42px;height:42px;border-radius:13px;background:var(--pink-soft);
+    display:grid;place-items:center;flex:none;
+  }
+  .biz-info h2{font-size:19px;line-height:1.3;letter-spacing:-.02em;margin:0;color:var(--ink)}
+  .biz-info dl{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px;margin:0;
+  }
+  .biz-info dt{font-size:12.5px;font-weight:800;color:var(--muted);margin-bottom:4px}
+  .biz-info dd{
+    margin:0;font-size:15.5px;font-weight:700;color:var(--ink-2);
+    line-height:1.5;word-break:keep-all;overflow-wrap:break-word;
+  }
+  .biz-info dd.biz-number{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+  @media (max-width:640px){
+    .biz-info{padding:22px 20px;border-radius:20px}
+    .biz-info dl{grid-template-columns:1fr;gap:15px}
+    .biz-info dd{font-size:15px}
+  }
 
   /* ---------- DM / partner CTAs, app image ---------- */
   .btn-dm{background:#171114;color:#fff;box-shadow:0 14px 30px rgba(23,17,20,.28)}
@@ -1053,6 +1077,32 @@
 <footer>
   <div class="wrap">
     <div class="f-brand">캠톡파트너스</div>
+    <section class="biz-info" id="business-info" aria-labelledby="bizInfoTitle">
+      <div class="biz-info-head">
+        <span class="biz-info-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3 5 5.6v5.2c0 4.6 3 8 7 9.7 4-1.7 7-5.1 7-9.7V5.6L12 3Z" stroke="#e51f2f" stroke-width="2.2" stroke-linejoin="round"/><path d="m9 11.6 2.2 2.2 4.2-4.2" stroke="#e51f2f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h2 id="bizInfoTitle">사업자 정보</h2>
+      </div>
+      <dl>
+        <div>
+          <dt>상호</dt>
+          <dd>주식회사 비트바이트솔루션 (bitbitesolution Inc.)</dd>
+        </div>
+        <div>
+          <dt>대표자</dt>
+          <dd>황성기</dd>
+        </div>
+        <div>
+          <dt>사업자등록번호</dt>
+          <dd class="biz-number">198-81-02361</dd>
+        </div>
+        <div>
+          <dt>사업장 주소</dt>
+          <dd>서울특별시 강남구 논현로154길 10, 2층 203호 (신사동)</dd>
+        </div>
+      </dl>
+    </section>
     <p>만 19세 이상 성인 여성을 대상으로 하는 크리에이터 모집 안내 페이지예요.</p>
     <p>페이지의 수익 예시는 통화 1분 900원 기준으로 계산한 예상치이며, 실제 수익은 통화량과 활동 시간대에 따라 달라질 수 있어요. 수익을 보장하지 않아요.</p>
     <p>문의: 카카오톡 ID 0825ii · camtalkpartner@gmail.com</p>
